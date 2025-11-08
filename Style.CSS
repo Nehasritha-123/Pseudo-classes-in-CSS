@@ -1,0 +1,64 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(43, 226, 174);
+    color: rgb(202, 226, 13);
+}
+
+h1{
+    color: aqua;
+
+}
+
+/* Attribute selector */
+a{
+    color: rgb(5, 200, 25);
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(3, 121, 82);
+}
+
+/* Child selector */ 
+ul > li {
+    font-weight: bold;
+}
+
+/* Sibling selector */
+h1 + p {
+    background-color: rgb(5, 85, 85);
+    padding: 10px;
+    border-radius: 5px;
+
+}
+
+/* :hover Pseudo-class */
+ul li:hover {
+color: rgb(63, 160, 160);
+}
+
+/* :nth-child(n) Pseudo-class */
+ul li:nth-child(3) {
+    background-color: rgb(63, 160, 160);
+}
+
+/* :not(selector) Pseudo-class */
+p:not(:first-of-type) {
+    text-decoration: underline;
+
+}
+
+/*:: Pseudo-element */
+ul li::before{
+    content: "🚀";
+}
+
+a::after{
+    content:"⭐" ;
+
+}
+
+p::first-letter {
+    font-size : 200%;
+    color:rgb(76, 112, 66)
+}
